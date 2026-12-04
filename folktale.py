@@ -15,7 +15,7 @@ CAT_ART = [
 ]
 
 while True:
-    os.system("cls")
+    os.system("clear")
     
     print("Your Cat:")
     for line in CAT_ART:
